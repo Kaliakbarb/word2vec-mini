@@ -4,3 +4,4 @@
 - simplify help text
 - adjust naming
 - improve output formatting
+- simplify docs wording
