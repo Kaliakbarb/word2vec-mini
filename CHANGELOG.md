@@ -5,3 +5,4 @@
 - adjust naming
 - improve output formatting
 - simplify docs wording
+- tighten error handling
