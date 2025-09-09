@@ -6,3 +6,4 @@
 - improve output formatting
 - simplify docs wording
 - tighten error handling
+- polish output formatting
