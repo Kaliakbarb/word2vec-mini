@@ -7,3 +7,4 @@
 - simplify docs wording
 - tighten error handling
 - polish output formatting
+- improve config handling
