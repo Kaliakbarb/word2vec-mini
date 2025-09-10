@@ -8,3 +8,4 @@
 - [ ] performance pass
 - [ ] publish a small demo
 - [ ] sweep learning rates
+- [ ] support a config file
