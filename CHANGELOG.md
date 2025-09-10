@@ -9,3 +9,4 @@
 - polish output formatting
 - improve config handling
 - adjust main loop
+- polish logging
