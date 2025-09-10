@@ -10,3 +10,4 @@
 - improve config handling
 - adjust main loop
 - polish logging
+- polish help text
