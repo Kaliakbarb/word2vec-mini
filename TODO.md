@@ -11,3 +11,4 @@
 - [ ] support a config file
 - [ ] handle unicode input
 - [ ] better error messages
+- [ ] add a CI workflow
