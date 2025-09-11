@@ -12,3 +12,4 @@
 - polish logging
 - polish help text
 - tighten input parsing
+- refine logging
