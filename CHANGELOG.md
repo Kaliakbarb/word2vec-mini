@@ -11,3 +11,4 @@
 - adjust main loop
 - polish logging
 - polish help text
+- tighten input parsing
