@@ -12,3 +12,4 @@
 - [ ] handle unicode input
 - [ ] better error messages
 - [ ] add a CI workflow
+- [ ] try a deeper net
