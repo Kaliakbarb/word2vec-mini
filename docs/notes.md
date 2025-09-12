@@ -11,3 +11,4 @@
 - tried a bigger hidden layer, no gain past 32 units
 - renamed things until the code read like a sentence
 - seeded runs to make results reproducible
+- edge case: empty input used to crash, fixed
