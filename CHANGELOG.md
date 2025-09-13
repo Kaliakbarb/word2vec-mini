@@ -13,3 +13,4 @@
 - polish help text
 - tighten input parsing
 - refine logging
+- fix edge case handling
