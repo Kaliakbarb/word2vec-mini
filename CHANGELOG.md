@@ -15,3 +15,4 @@
 - refine logging
 - fix edge case handling
 - refine startup flow
+- rework edge case handling
