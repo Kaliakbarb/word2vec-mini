@@ -17,3 +17,4 @@
 - [ ] refactor into modules
 - [ ] add examples to the readme
 - [ ] add colors to output
+- [ ] add tests
