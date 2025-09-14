@@ -14,3 +14,4 @@
 - tighten input parsing
 - refine logging
 - fix edge case handling
+- refine startup flow
