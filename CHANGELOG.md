@@ -19,3 +19,4 @@
 - adjust input parsing
 - improve edge case handling
 - tighten docs wording
+- simplify main loop
