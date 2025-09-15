@@ -20,3 +20,4 @@
 - improve edge case handling
 - tighten docs wording
 - simplify main loop
+- rework output formatting
