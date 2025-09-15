@@ -18,3 +18,4 @@
 - [ ] add examples to the readme
 - [ ] add colors to output
 - [ ] add tests
+- [ ] performance pass
