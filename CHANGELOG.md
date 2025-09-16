@@ -22,3 +22,4 @@
 - simplify main loop
 - rework output formatting
 - refine edge case handling
+- clean up help text
