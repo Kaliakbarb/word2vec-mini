@@ -21,3 +21,4 @@
 - tighten docs wording
 - simplify main loop
 - rework output formatting
+- refine edge case handling
