@@ -23,3 +23,4 @@
 - rework output formatting
 - refine edge case handling
 - clean up help text
+- refine config handling
