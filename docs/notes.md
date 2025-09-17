@@ -17,3 +17,4 @@
 - learning rate 0.5 diverges, 0.1 is stable
 - wrote down ideas from a paper I skimmed today
 - profiled the slow path, most of the time is the inner loop
+- normalization details matter way more than expected
