@@ -27,3 +27,4 @@
 - tighten edge case handling
 - fix logging
 - improve error handling
+- rework config handling
