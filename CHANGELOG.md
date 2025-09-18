@@ -25,3 +25,4 @@
 - clean up help text
 - refine config handling
 - tighten edge case handling
+- fix logging
