@@ -28,3 +28,4 @@
 - fix logging
 - improve error handling
 - rework config handling
+- polish docs wording
