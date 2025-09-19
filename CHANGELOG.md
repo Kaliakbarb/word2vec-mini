@@ -29,3 +29,4 @@
 - improve error handling
 - rework config handling
 - polish docs wording
+- improve startup flow
