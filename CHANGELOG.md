@@ -31,3 +31,4 @@
 - polish docs wording
 - improve startup flow
 - tweak config handling
+- tighten hyperparameters
