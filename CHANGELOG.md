@@ -30,3 +30,4 @@
 - rework config handling
 - polish docs wording
 - improve startup flow
+- tweak config handling
