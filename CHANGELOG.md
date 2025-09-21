@@ -32,3 +32,4 @@
 - improve startup flow
 - tweak config handling
 - tighten hyperparameters
+- simplify validation
