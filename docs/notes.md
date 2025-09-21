@@ -20,3 +20,4 @@
 - normalization details matter way more than expected
 - tried a bigger hidden layer, no gain past 32 units
 - renamed things until the code read like a sentence
+- seeded runs to make results reproducible
