@@ -33,3 +33,4 @@
 - tweak config handling
 - tighten hyperparameters
 - simplify validation
+- adjust state handling
