@@ -39,3 +39,4 @@
 - clean up docs wording
 - tweak hyperparameters
 - tweak validation
+- tighten validation
