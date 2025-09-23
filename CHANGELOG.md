@@ -35,3 +35,4 @@
 - simplify validation
 - adjust state handling
 - rework state handling
+- clean up error handling
