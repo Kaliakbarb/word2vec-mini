@@ -36,3 +36,4 @@
 - adjust state handling
 - rework state handling
 - clean up error handling
+- clean up docs wording
