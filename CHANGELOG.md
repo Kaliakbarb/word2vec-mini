@@ -37,3 +37,4 @@
 - rework state handling
 - clean up error handling
 - clean up docs wording
+- tweak hyperparameters
