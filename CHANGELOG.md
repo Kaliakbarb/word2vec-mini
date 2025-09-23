@@ -38,3 +38,4 @@
 - clean up error handling
 - clean up docs wording
 - tweak hyperparameters
+- tweak validation
