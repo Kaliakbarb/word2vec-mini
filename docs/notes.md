@@ -22,3 +22,4 @@
 - renamed things until the code read like a sentence
 - seeded runs to make results reproducible
 - edge case: empty input used to crash, fixed
+- sketched v2 of the interface on paper
