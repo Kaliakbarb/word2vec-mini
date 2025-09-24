@@ -27,3 +27,4 @@
 - [ ] add a CI workflow
 - [ ] try a deeper net
 - [ ] add plots of the training curve
+- [ ] refactor into modules
