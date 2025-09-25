@@ -41,3 +41,4 @@
 - tweak validation
 - tighten validation
 - clean up input parsing
+- rework input parsing
