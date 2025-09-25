@@ -40,3 +40,4 @@
 - tweak hyperparameters
 - tweak validation
 - tighten validation
+- clean up input parsing
