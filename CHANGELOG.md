@@ -42,3 +42,4 @@
 - tighten validation
 - clean up input parsing
 - rework input parsing
+- adjust startup flow
