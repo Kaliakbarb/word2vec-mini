@@ -44,3 +44,4 @@
 - rework input parsing
 - adjust startup flow
 - fix state handling
+- polish state handling
