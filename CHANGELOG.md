@@ -45,3 +45,4 @@
 - adjust startup flow
 - fix state handling
 - polish state handling
+- clean up hyperparameters
