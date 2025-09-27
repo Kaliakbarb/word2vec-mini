@@ -46,3 +46,4 @@
 - fix state handling
 - polish state handling
 - clean up hyperparameters
+- polish main loop
