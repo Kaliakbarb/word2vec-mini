@@ -34,3 +34,4 @@
 - edge case: empty input used to crash, fixed
 - sketched v2 of the interface on paper
 - removed dead code left from the prototype
+- learning rate 0.5 diverges, 0.1 is stable
