@@ -33,3 +33,4 @@
 - [ ] add tests
 - [ ] performance pass
 - [ ] publish a small demo
+- [ ] sweep learning rates
