@@ -32,3 +32,4 @@
 - [ ] add colors to output
 - [ ] add tests
 - [ ] performance pass
+- [ ] publish a small demo
