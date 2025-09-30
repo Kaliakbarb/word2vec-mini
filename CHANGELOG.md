@@ -48,3 +48,4 @@
 - clean up hyperparameters
 - polish main loop
 - polish hyperparameters
+- tighten state handling
